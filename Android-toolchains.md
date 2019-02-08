@@ -1,6 +1,11 @@
-# NDK r19 Beta 1
+Cf. https://developer.android.com/ndk/
 
+# NDK r19
+
+Cf. https://github.com/android-ndk/ndk/wiki/Changelog-r19
 - It is no longer necessary (i.e. possible) to create standalone toolchains. There are prefix variants of the compiler, e.g. `armv7a-linux-androideabi26-clang++`.
+- ndk-depends has been removed.
+- The GCC wrapper scripts which redirected to Clang have been removed.
 
 
 # NDK r18b
