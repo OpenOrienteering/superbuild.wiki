@@ -1,6 +1,6 @@
 | Package | Debian stable | Superbuild 2018.x | Debian testing | Superbuild WIP |
 |---------|---------------|-------------------|----------------|----------------|
-| base-files |
+| [base-files](https://tracker.debian.org/pkg/base-files) | 9.9+deb9u7 | 9.9 | 10.1 | 9.9 |
 | [curl](https://tracker.debian.org/pkg/curl) | ![](https://repology.org/badge/version-only-for-repo/debian_stable/curl.svg) | 7.52.1-5+deb9u4 | ![](https://repology.org/badge/version-only-for-repo/debian_testing/curl.svg) | 7.52.1-5+deb9u4 |
 | [doxygen](https://tracker.debian.org/pkg/doxygen) | ![](https://repology.org/badge/version-only-for-repo/debian_stable/doxygen.svg) | 1.8.13 | ![](https://repology.org/badge/version-only-for-repo/debian_testing/doxygen.svg) | 1.8.13 |
 | [expat](https://tracker.debian.org/pkg/expat) | ![](https://repology.org/badge/version-only-for-repo/debian_stable/expat.svg) | 2.2.0-2+deb9u1 | ![](https://repology.org/badge/version-only-for-repo/debian_testing/expat.svg) | 2.2.0-2+deb9u1 |
