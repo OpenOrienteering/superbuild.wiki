@@ -15,6 +15,6 @@
 | [sqlite3](https://tracker.debian.org/pkg/sqlite3) | ![](https://repology.org/badge/version-only-for-repo/debian_stable/sqlite3.svg) | 3.17.0 | ![](https://repology.org/badge/version-only-for-repo/debian_testing/sqlite3.svg) | 3.17.0 |
 | [tiff](https://tracker.debian.org/pkg/tiff) | ![](https://repology.org/badge/version-only-for-repo/debian_stable/tiff.svg) | 4.0.8-2+deb9u2 | ![](https://repology.org/badge/version-only-for-repo/debian_testing/tiff.svg) | 4.0.8-2+deb9u2 |
 | [xz-utils](https://tracker.debian.org/pkg/xz) | ![](https://repology.org/badge/version-only-for-repo/debian_stable/xz.svg) | 5.2.2-1.2 | ![](https://repology.org/badge/version-only-for-repo/debian_testing/xz.svg) | 5.2.2-1.2 |
-| [zlib](https://tracker.debian.org/pkg/zlib) | ![](https://repology.org/badge/version-only-for-repo/debian_stable/zlib.svg) | 1.2.8.dfsg-5 | ![](https://repology.org/badge/version-only-for-repo/debian_testing/zlib.svg) | 1.2.8.dfsg-5 |
+| [zlib](https://tracker.debian.org/pkg/zlib) | ![](https://repology.org/badge/version-only-for-repo/debian_stable/zlib.svg) | 1.2.8.dfsg-5 | ![](https://repology.org/badge/version-only-for-repo/debian_testing/zlib.svg) | 1.2.11-1 |
 
 Badges from https://repology.org/
